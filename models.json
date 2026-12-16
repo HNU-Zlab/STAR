@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "models": {
+    "star_0p59m": {
+      "name": "STAR-0.59M",
+      "source_checkpoint_sha256": "aa01711f634af1f43729e8b8858b241ec83b3d5ed7b55dbee113b21d057615c1",
+      "source_parameter_count": 591199,
+      "inference_parameter_count": 584926,
+      "export_note": "Only the unused progress head is omitted; action-path weights are unchanged.",
+      "files": {
+        "model.safetensors": "bb73ecb3e2db7d23a3f3461eed1198510cdcd84e960af629d55348b463716e3a",
+        "config.json": "affe56d1b5a702d4b17f9ed1d6a2e77680f8b9d9a57872420f84a08f7f463711",
+        "normalization.json": "0a18af65f91efaeb9707e8873c7ec37cdf1e9f62e5a94c8a4468768ff185544e"
+      },
+      "reference_results": {
+        "standard": {
+          "categories": {
+            "clean": {
+              "successes": 1929,
+              "episodes": 2000,
+              "shards": 40,
+              "percent": 96.45
+            }
+          },
+          "pooled_percent": 96.45
+        },
+        "plus": {
+          "categories": {
+            "background": {
+              "successes": 318,
+              "episodes": 1076,
+              "shards": 1076,
+              "percent": 29.55390334572491
+            },
+            "robot": {
+              "successes": 1028,
+              "episodes": 1550,
+              "shards": 1550,
+              "percent": 66.3225806451613
+            },
+            "camera": {
+              "successes": 777,
+              "episodes": 1599,
+              "shards": 1599,
+              "percent": 48.592870544090054
+            },
+            "language": {
+              "successes": 1394,
+              "episodes": 1537,
+              "shards": 1537,
+              "percent": 90.69616135328562
+            },
+            "noise": {
+              "successes": 1363,
+              "episodes": 1601,
+              "shards": 1601,
+              "percent": 85.13429106808245
+            },
+            "layout": {
+              "successes": 1099,
+              "episodes": 1525,
+              "shards": 1525,
+              "percent": 72.06557377049181
+            },
+            "light": {
+              "successes": 1016,
+              "episodes": 1142,
+              "shards": 1142,
+              "percent": 88.96672504378283
+            }
+          },
+          "pooled_percent": 69.74077766699901,
+          "six_non_language_successes": 5601,
+          "six_non_language_episodes": 8493,
+          "six_non_language_pooled_percent": 65.94842811727305
+        }
+      }
+    },
+    "star_4p96m": {
+      "name": "STAR-4.96M",
+      "source_checkpoint_sha256": "ea41938bbce7df17a15d36e38f751a7596247933a993eee87b69fffcaac2077b",
+      "source_parameter_count": 4955903,
+      "inference_parameter_count": 4939390,
+      "export_note": "Only the unused progress head is omitted; action-path weights are unchanged.",
+      "files": {
+        "model.safetensors": "cc25ee5e3a19a2c03146810851bd806428b4621e774c77d36cad4ba9c0bbc700",
+        "config.json": "7a10887f3a41709673ef5ce452d263309bcebf673859ad08e1189e3efe6aac36",
+        "normalization.json": "0a18af65f91efaeb9707e8873c7ec37cdf1e9f62e5a94c8a4468768ff185544e"
+      },
+      "reference_results": {
+        "standard": {
+          "categories": {
+            "clean": {
+              "successes": 1956,
+              "episodes": 2000,
+              "shards": 40,
+              "percent": 97.8
+            }
+          },
+          "pooled_percent": 97.8
+        },
+        "plus": {
+          "categories": {
+            "background": {
+              "successes": 552,
+              "episodes": 1076,
+              "shards": 1076,
+              "percent": 51.301115241635685
+            },
+            "robot": {
+              "successes": 1035,
+              "episodes": 1550,
+              "shards": 1550,
+              "percent": 66.7741935483871
+            },
+            "camera": {
+              "successes": 645,
+              "episodes": 1599,
+              "shards": 1599,
+              "percent": 40.33771106941839
+            },
+            "language": {
+              "successes": 1489,
+              "episodes": 1537,
+              "shards": 1537,
+              "percent": 96.87703318152245
+            },
+            "noise": {
+              "successes": 1294,
+              "episodes": 1601,
+              "shards": 1601,
+              "percent": 80.82448469706434
+            },
+            "layout": {
+              "successes": 1125,
+              "episodes": 1525,
+              "shards": 1525,
+              "percent": 73.77049180327869
+            },
+            "light": {
+              "successes": 1029,
+              "episodes": 1142,
+              "shards": 1142,
+              "percent": 90.10507880910683
+            }
+          },
+          "pooled_percent": 71.47557328015952,
+          "six_non_language_successes": 5680,
+          "six_non_language_episodes": 8493,
+          "six_non_language_pooled_percent": 66.87860591075003
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "STAR-4.96M",
+  "source_checkpoint_sha256": "ea41938bbce7df17a15d36e38f751a7596247933a993eee87b69fffcaac2077b",
+  "source_parameter_count": 4955903,
+  "inference_parameter_count": 4939390,
+  "export_note": "Only the unused progress head is omitted; action-path weights are unchanged.",
+  "files": {
+    "model.safetensors": "cc25ee5e3a19a2c03146810851bd806428b4621e774c77d36cad4ba9c0bbc700",
+    "config.json": "7a10887f3a41709673ef5ce452d263309bcebf673859ad08e1189e3efe6aac36",
+    "normalization.json": "0a18af65f91efaeb9707e8873c7ec37cdf1e9f62e5a94c8a4468768ff185544e"
+  }
+}

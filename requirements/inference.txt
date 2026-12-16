@@ -1,0 +1,6 @@
+# Reference inference environment. Select the appropriate PyTorch CUDA/CPU wheel index.
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.2.6
+einops==0.8.2
+safetensors==0.8.0

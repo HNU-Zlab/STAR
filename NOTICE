@@ -1,0 +1,11 @@
+STAR inference release
+Copyright 2026 STAR contributors
+
+This distribution contains inference components adapted from MINERVA
+(Copyright 2026 MINERVA contributors) and LeRobot
+(Copyright 2024-2025 The HuggingFace Inc. team), under Apache License 2.0.
+Modifications isolate the deployed architecture, deterministic preprocessing,
+streaming inference and evaluation, and omit training-only components.
+
+STAR is not affiliated with or endorsed by Hugging Face.
+See THIRD_PARTY_NOTICES.md for attribution. This notice does not modify LICENSE.

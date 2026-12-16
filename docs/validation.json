@@ -1,0 +1,71 @@
+{
+  "scope": "CPU FP32 comparison against the original implementation, synthetic inputs; not a benchmark rerun.",
+  "torch": "2.11.0+cu128",
+  "models": {
+    "star_0p59m": {
+      "inference_tensors_unchanged": true,
+      "full_chunks_task_ids_tested": 40,
+      "normalized_full_chunk_max_abs_error": 0.0,
+      "stream_steps": 20,
+      "stream_batch_size": 2,
+      "stream_action_max_abs_error": 0.0,
+      "normalization_exact": true,
+      "episode_reset_exact": true
+    },
+    "star_4p96m": {
+      "inference_tensors_unchanged": true,
+      "full_chunks_task_ids_tested": 40,
+      "normalized_full_chunk_max_abs_error": 0.0,
+      "stream_steps": 20,
+      "stream_batch_size": 2,
+      "stream_action_max_abs_error": 0.0,
+      "normalization_exact": true,
+      "episode_reset_exact": true
+    }
+  },
+  "simulation_smoke": {
+    "standard": {
+      "model": "star_0p59m",
+      "jobs": 1,
+      "episodes": 1,
+      "policy_steps": 2,
+      "result": "pass"
+    },
+    "plus": {
+      "model": "star_4p96m",
+      "jobs": 1,
+      "episodes": 1,
+      "policy_steps": 2,
+      "result": "pass"
+    },
+    "standard_batch_reset": {
+      "batch_size": 5,
+      "initial_indices_first_reset": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "initial_indices_second_reset": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "policy_steps": 2,
+      "result": "pass"
+    },
+    "note": "Input, rendering, policy and control-path checks only. These short smoke tests do not estimate benchmark success rates."
+  },
+  "standard_task_assets": {
+    "files": 80,
+    "matching_pinned_upstream_git_blobs": 80,
+    "result": "pass"
+  },
+  "installation": {
+    "isolated_editable_install": "pass",
+    "inference_from_outside_checkout_both_models": "pass"
+  }
+}
